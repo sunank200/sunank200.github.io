@@ -1,53 +1,18 @@
 ---
-layout: base
+layout: site
 ---
 
-{% include header.html type="post" %}
 {% include mathjax.html %}
-
-<div class="container">
-  <div class="row">
-    <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
-
-      <article role="main" class="blog-post">
-        {{ content }}
-      </article>
-
-      {% if page.tags.size > 0 %}
-        <div class="blog-tags">
-          Tags:
-          {% if site.link-tags %}
-          {% for tag in page.tags %}
-            <a href="/tag/{{ tag }}">{{ tag }}</a>
-          {% endfor %}
-          {% else %}
-            {{ page.tags | join: ", " }}
-          {% endif %}
-        </div>
-      {% endif %}
-
-      {% if page.social-share %}
-        {% include social-share.html %}
-      {% endif %}
-
-      <ul class="pager blog-pager">
-        {% if page.previous.url %}
-        <li class="previous">
-          <a href="{{ page.previous.url | prepend: site.baseurl | replace: '//', '/' }}" data-toggle="tooltip" data-placement="top" title="{{page.previous.title}}">&larr; Previous Post</a>
-        </li>
-        {% endif %}
-        {% if page.next.url %}
-        <li class="next">
-          <a href="{{ page.next.url | prepend: site.baseurl | replace: '//', '/' }}" data-toggle="tooltip" data-placement="top" title="{{page.next.title}}">Next Post &rarr;</a>
-        </li>
-        {% endif %}
-      </ul>
-
-      {% if page.comments %}
-        <div class="disqus-comments">
-          {% include disqus.html %}
-        </div>
-      {% endif %}
-    </div>
+<header class="page-header">
+  <div class="wrap">
+    {% include site-nav.html %}
+    <h1>{{ page.title }}</h1>
+    <p>{{ page.date | date: "%B %-d, %Y" }}</p>
   </div>
-</div>
+</header>
+<main id="main" class="wrap prose">
+  {{ content }}
+  <p class="more-left">
+    <a href="{{ '/blog/' | relative_url }}">See all posts&nbsp;<span aria-hidden="true">&rsaquo;</span></a>
+  </p>
+</main>

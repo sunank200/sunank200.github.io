@@ -1,4 +1,4 @@
-/* Shared by the home, page and resume layouts. Blog posts still use main.css. */
+/* Used by every page. */
 :root {
   --ink: #1c1d20;
   --muted: #5d5f65;
@@ -421,9 +421,80 @@ iframe {
   border: 0;
 }
 
-.pdf {
-  height: min(1100px, 85vh);
-  margin-top: 24px;
+.prose pre {
+  margin: 20px 0;
+  padding: 18px 20px;
+  overflow-x: auto;
+  border-radius: 14px;
+  background: var(--field);
+  font-size: 15px;
+  line-height: 1.6;
+  letter-spacing: 0;
+}
+
+.prose pre code {
+  font-size: inherit;
+  overflow-wrap: normal;
+}
+
+.post-preview h2 {
+  margin-top: 0;
+}
+
+.post-meta {
+  color: var(--muted);
+}
+
+/* Resume */
+.prose section:first-child h2 {
+  margin-top: 0;
+}
+
+.resume-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr);
+  column-gap: 32px;
+  align-items: baseline;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.resume-row h3 {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.resume-row p {
+  margin: 0;
+}
+
+.resume-row h3 + p,
+.resume-row h3 + p + p {
+  color: var(--muted);
+}
+
+.resume-row > h3 + p {
+  color: var(--ink);
+}
+
+.resume-row ul {
+  margin: 8px 0 0;
+  padding-left: 1.1em;
+}
+
+.resume-row .resume-role {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 28px;
+  margin-top: 56px;
 }
 
 .experience-item,
@@ -496,7 +567,8 @@ iframe {
 
   .hero-body,
   .row,
-  .row-job {
+  .row-job,
+  .resume-row {
     grid-template-columns: minmax(0, 1fr);
     row-gap: 4px;
   }
