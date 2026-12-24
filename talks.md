@@ -4,57 +4,6 @@ title: Talks & Presentations
 subtitle: Technical talks and conference presentations
 ---
 
-<style>
-.embed-container {
-  position: relative;
-  padding-bottom: 56.25%;
-  height: 0;
-  overflow: hidden;
-  max-width: 100%;
-  margin: 20px 0;
-}
-
-.embed-container iframe,
-.embed-container object,
-.embed-container embed {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: none;
-}
-
-.slides-container {
-  position: relative;
-  padding-bottom: 60%;
-  height: 0;
-  overflow: hidden;
-  max-width: 100%;
-  margin: 20px 0;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-}
-
-.slides-container iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: none;
-}
-
-.talk-links {
-  margin-top: 15px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-</style>
-
-## Talks & Presentations
-
 ### 2026
 
 #### Streamlining Your Airflow Upgrade (Bangalore Meetup)
@@ -65,7 +14,7 @@ subtitle: Technical talks and conference presentations
 Meetup version of my Airflow Summit 2026 talk.
 
 <div class="talk-links">
-<a href="https://www.meetup.com/bangalore-apache-airflow-meetup/events/316187434/" class="btn btn-primary" target="_blank">🔗 View Meetup Event</a>
+<a href="https://www.meetup.com/bangalore-apache-airflow-meetup/events/316187434/" class="btn btn-primary" target="_blank">View Meetup Event</a>
 </div>
 
 ---
@@ -78,9 +27,9 @@ Meetup version of my Airflow Summit 2026 talk.
 Updated version of my 2025 talk, for teams still moving from Airflow 2.x to 3.
 
 <div class="talk-links">
-<a href="https://airflowsummit.org/sessions/2026/streamlining-your-airflow-upgrade-essential-tools-for-migrating-from-2-x-to-3/" class="btn btn-primary" target="_blank">🔗 View Talk on Airflow Summit</a>
-<a href="https://www.youtube.com/watch?v=lXoXT5tatUw" class="btn btn-outline" target="_blank">🎥 Watch on YouTube</a>
-<a href="https://airflowsummit.org/slides/2026/streamlining-your-airflow-upgrade.pdf" class="btn btn-outline" target="_blank">📊 View Slides</a>
+<a href="https://airflowsummit.org/sessions/2026/streamlining-your-airflow-upgrade-essential-tools-for-migrating-from-2-x-to-3/" class="btn btn-primary" target="_blank">View Talk on Airflow Summit</a>
+<a href="https://www.youtube.com/watch?v=lXoXT5tatUw" class="btn btn-outline" target="_blank">Watch on YouTube</a>
+<a href="https://airflowsummit.org/slides/2026/streamlining-your-airflow-upgrade.pdf" class="btn btn-outline" target="_blank">View Slides</a>
 </div>
 
 ---
@@ -94,9 +43,9 @@ Updated version of my 2025 talk, for teams still moving from Airflow 2.x to 3.
 **Co-presenter:** Rahul Vats
 
 <div class="talk-links">
-<a href="https://airflowsummit.org/sessions/2025/beyond-execution-dates-empowering-inference-execution-and-hyper-parameter-tuning-with-airflow-3/" class="btn btn-primary" target="_blank">🔗 View Talk on Airflow Summit</a>
-<a href="https://www.youtube.com/watch?v=a_OUOllCBmA" class="btn btn-outline" target="_blank">🎥 Watch on YouTube</a>
-<a href="https://airflowsummit.org/slides/2025/beyond-execution-dates.pdf" class="btn btn-outline" target="_blank">📊 View Slides</a>
+<a href="https://airflowsummit.org/sessions/2025/beyond-execution-dates-empowering-inference-execution-and-hyper-parameter-tuning-with-airflow-3/" class="btn btn-primary" target="_blank">View Talk on Airflow Summit</a>
+<a href="https://www.youtube.com/watch?v=a_OUOllCBmA" class="btn btn-outline" target="_blank">Watch on YouTube</a>
+<a href="https://airflowsummit.org/slides/2025/beyond-execution-dates.pdf" class="btn btn-outline" target="_blank">View Slides</a>
 </div>
 
 ---
@@ -109,9 +58,9 @@ Updated version of my 2025 talk, for teams still moving from Airflow 2.x to 3.
 First version of the talk, covering upgrade prerequisites, `airflow config update` and Ruff checks for Airflow 3.
 
 <div class="talk-links">
-<a href="https://airflowsummit.org/sessions/2025/seamless-airflow-upgrades/" class="btn btn-primary" target="_blank">🔗 View Talk on Airflow Summit</a>
-<a href="https://www.youtube.com/watch?v=u-Ce_VWumoA" class="btn btn-outline" target="_blank">🎥 Watch on YouTube</a>
-<a href="https://airflowsummit.org/slides/2025/seamless-airflow-upgrades-migrating-from-2_x-to-3.pdf" class="btn btn-outline" target="_blank">📊 View Slides</a>
+<a href="https://airflowsummit.org/sessions/2025/seamless-airflow-upgrades/" class="btn btn-primary" target="_blank">View Talk on Airflow Summit</a>
+<a href="https://www.youtube.com/watch?v=u-Ce_VWumoA" class="btn btn-outline" target="_blank">Watch on YouTube</a>
+<a href="https://airflowsummit.org/slides/2025/seamless-airflow-upgrades-migrating-from-2_x-to-3.pdf" class="btn btn-outline" target="_blank">View Slides</a>
 </div>
 
 ---
@@ -122,7 +71,7 @@ First version of the talk, covering upgrade prerequisites, `airflow config updat
 **Date:** July 2025
 
 <div class="talk-links">
-<a href="https://youtu.be/3wvR-gHNWrI" class="btn btn-outline" target="_blank">🎥 Watch on YouTube</a>
+<a href="https://youtu.be/3wvR-gHNWrI" class="btn btn-outline" target="_blank">Watch on YouTube</a>
 </div>
 
 ---
@@ -135,9 +84,9 @@ First version of the talk, covering upgrade prerequisites, `airflow config updat
 **Date:** 2024
 
 <div class="talk-links">
-<a href="https://airflowsummit.org/sessions/2024/mastering-advanced-dataset-scheduling-in-apache-airflow/" class="btn btn-primary" target="_blank">🔗 View Talk on Airflow Summit</a>
-<a href="https://www.youtube.com/watch?v=qkMSarl7BVE" class="btn btn-outline" target="_blank">🎥 Watch on YouTube</a>
-<a href="https://airflowsummit.org/slides/2024/69-Mastering-Advanced-Dataset-Scheduling-in-Apache-Airflow.pdf" class="btn btn-outline" target="_blank">📊 View Slides</a>
+<a href="https://airflowsummit.org/sessions/2024/mastering-advanced-dataset-scheduling-in-apache-airflow/" class="btn btn-primary" target="_blank">View Talk on Airflow Summit</a>
+<a href="https://www.youtube.com/watch?v=qkMSarl7BVE" class="btn btn-outline" target="_blank">Watch on YouTube</a>
+<a href="https://airflowsummit.org/slides/2024/69-Mastering-Advanced-Dataset-Scheduling-in-Apache-Airflow.pdf" class="btn btn-outline" target="_blank">View Slides</a>
 </div>
 
 ---
@@ -163,7 +112,7 @@ First version of the talk, covering upgrade prerequisites, `airflow config updat
 </div>
 
 <div class="talk-links">
-<a href="https://docs.google.com/presentation/d/1pf6U8Tg_LvNsOME9beOzg9jqmurEWM3jgCGRrRBm9No/edit?usp=sharing" class="btn btn-outline" target="_blank">📊 Open in Google Slides</a>
+<a href="https://docs.google.com/presentation/d/1pf6U8Tg_LvNsOME9beOzg9jqmurEWM3jgCGRrRBm9No/edit?usp=sharing" class="btn btn-outline" target="_blank">Open in Google Slides</a>
 </div>
 
 ---
@@ -208,8 +157,8 @@ First version of the talk, covering upgrade prerequisites, `airflow config updat
 </div>
 
 <div class="talk-links">
-<a href="https://youtu.be/QhSn9oviZ9g?si=H6DQ9c9zd39dGtCI" class="btn btn-outline" target="_blank">🎥 Watch on YouTube (Primary)</a>
-<a href="https://youtu.be/JwjUMNlu7Is" class="btn btn-outline" target="_blank">🎥 Watch on YouTube (Alternative)</a>
-<a href="https://docs.google.com/presentation/d/19b2AW2fzz-M3uAlCU-VrNqbF-Q6mmAgeMo2Woyu0uVk/edit?usp=sharing" class="btn btn-outline" target="_blank">📊 Open in Google Slides</a>
+<a href="https://youtu.be/QhSn9oviZ9g?si=H6DQ9c9zd39dGtCI" class="btn btn-outline" target="_blank">Watch on YouTube (Primary)</a>
+<a href="https://youtu.be/JwjUMNlu7Is" class="btn btn-outline" target="_blank">Watch on YouTube (Alternative)</a>
+<a href="https://docs.google.com/presentation/d/19b2AW2fzz-M3uAlCU-VrNqbF-Q6mmAgeMo2Woyu0uVk/edit?usp=sharing" class="btn btn-outline" target="_blank">Open in Google Slides</a>
 </div>
 

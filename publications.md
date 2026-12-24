@@ -14,7 +14,7 @@ You can also browse my [Google Scholar](https://scholar.google.com/citations?use
 **Venue:** 2020 ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)  
 **Impact:** This work contributed to winning Google's $2M AI Impact Challenge and is currently being used by 11,000+ farmers
 
-[📄 PDF](https://dl.acm.org/doi/10.1145/3394486.3403363){: .btn .btn-primary} [🎥 Video](https://youtu.be/LP_A4jydmz4){: .btn .btn-outline}
+[PDF](https://dl.acm.org/doi/10.1145/3394486.3403363){: .btn .btn-primary} [Video](https://youtu.be/LP_A4jydmz4){: .btn .btn-outline}
 
 ## Writing
 
@@ -29,4 +29,4 @@ You can also browse my [Google Scholar](https://scholar.google.com/citations?use
 **Type:** B.Tech thesis, National Institute of Technology Warangal, 2016  
 **Description:** Developed an award-winning algorithm for real-time bus position reporting without GPS
 
-[📄 Thesis](https://tinyurl.com/v659tvp4){: .btn .btn-primary}
+[Thesis](https://tinyurl.com/v659tvp4){: .btn .btn-primary}

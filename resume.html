@@ -1,20 +1,10 @@
 ---
 layout: page
 title: Resume
-use-site-title: true
 ---
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-H0TQ1LJ2VT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-H0TQ1LJ2VT');
-</script>
-
-<div id="pdf" style="height: 800px;"></div>
+<p><a class="button" href="/static/ankit_chaurasia_resume.pdf">Open the PDF</a></p>
+<div id="pdf" class="pdf"></div>
 <script src="/js/pdfobject.min.js"></script>
 <script>
-PDFObject.embed("../static/ankit_chaurasia_resume.pdf", "#pdf");
+  PDFObject.embed("/static/ankit_chaurasia_resume.pdf", "#pdf");
 </script>

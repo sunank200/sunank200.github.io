@@ -1,0 +1,129 @@
+---
+layout: site
+---
+
+<header class="hero">
+  <div class="wrap">
+    {% include site-nav.html %}
+    <div class="hero-body">
+      <div class="hero-text">
+        <h1>Ankit Chaurasia</h1>
+        <p>Software Engineer<br />Apache Airflow Contributor</p>
+      </div>
+      <div class="hero-photo">
+        <img src="{{ '/static/img/ankit-portrait.jpg' | relative_url }}" width="960" height="724" alt="Portrait of Ankit Chaurasia" />
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap bio" aria-label="About">
+    <div>
+      <p>I'm a software engineer at Apple, based in Hyderabad.</p>
+      <p>
+        Before Apple, I spent over four years at Astronomer working on Apache Airflow. I implemented AIP&#8209;83 end to end and
+        parts of AIP&#8209;72 for Airflow 3.0, and built the config tools that help teams upgrade from Airflow&nbsp;2.
+      </p>
+    </div>
+    <div>
+      <p>
+        Earlier, I was the first engineer at Wadhwani AI, where I grew the team to 25. We built a pest management system used
+        by over 11,000 cotton farmers and won a $2M Google AI Impact Challenge grant.
+      </p>
+      <p>
+        I speak regularly at Airflow Summit and co-authored a paper at KDD 2020. I studied computer science at NIT Warangal.
+      </p>
+    </div>
+  </section>
+
+  <section class="wrap section" id="open-source">
+    <h2>Open source.</h2>
+    <p class="intro">140+ pull requests merged into Apache Airflow.</p>
+    <div class="row">
+      <h3><a href="https://airflow.apache.org/docs/apache-airflow/stable/installation/upgrading_to_airflow3.html">Airflow 3 upgrades&nbsp;<span aria-hidden="true">&rsaquo;</span></a></h3>
+      <p>Commands that find and fix outdated Airflow settings, plus contributions to the Ruff rules that flag breaking DAG code.</p>
+    </div>
+    <div class="row">
+      <h3><a href="https://github.com/apache/airflow/pull/42404">AIP-83&nbsp;<span aria-hidden="true">&rsaquo;</span></a></h3>
+      <p>Removed the limit of one run per date, so Airflow can run model training and AI inference directly.</p>
+    </div>
+    <div class="row">
+      <h3><a href="https://github.com/astronomer/ask-astro">Ask-Astro&nbsp;<span aria-hidden="true">&rsaquo;</span></a></h3>
+      <p>A chatbot that answers Airflow questions, with Airflow loading its data.</p>
+    </div>
+    <div class="row">
+      <h3><a href="https://github.com/astronomer/astronomer-providers">Deferrable operators&nbsp;<span aria-hidden="true">&rsaquo;</span></a></h3>
+      <p>80+ operators that free up workers while they wait, cutting compute costs by up to 70%.</p>
+    </div>
+  </section>
+
+  <section class="band" id="talks">
+    <h2>On stage at Airflow Summit.</h2>
+    <div class="cards">
+      <article class="card">
+        <p class="card-where">Austin, 2026</p>
+        <h3>Streamlining Your Airflow Upgrade</h3>
+        <p class="card-links">
+          <a href="https://www.youtube.com/watch?v=lXoXT5tatUw" aria-label="Watch Streamlining Your Airflow Upgrade">Watch&nbsp;<span aria-hidden="true">&rsaquo;</span></a>
+          <a href="https://airflowsummit.org/slides/2026/streamlining-your-airflow-upgrade.pdf" aria-label="Slides for Streamlining Your Airflow Upgrade">Slides&nbsp;<span aria-hidden="true">&rsaquo;</span></a>
+        </p>
+      </article>
+      <article class="card">
+        <p class="card-where">Seattle, 2025</p>
+        <h3>Beyond Execution Dates</h3>
+        <p class="card-links">
+          <a href="https://www.youtube.com/watch?v=a_OUOllCBmA" aria-label="Watch Beyond Execution Dates">Watch&nbsp;<span aria-hidden="true">&rsaquo;</span></a>
+          <a href="https://airflowsummit.org/slides/2025/beyond-execution-dates.pdf" aria-label="Slides for Beyond Execution Dates">Slides&nbsp;<span aria-hidden="true">&rsaquo;</span></a>
+        </p>
+      </article>
+      <article class="card">
+        <p class="card-where">San Francisco, 2024</p>
+        <h3>Mastering Advanced Dataset Scheduling</h3>
+        <p class="card-links">
+          <a href="https://www.youtube.com/watch?v=qkMSarl7BVE" aria-label="Watch Mastering Advanced Dataset Scheduling">Watch&nbsp;<span aria-hidden="true">&rsaquo;</span></a>
+          <a href="https://airflowsummit.org/slides/2024/69-Mastering-Advanced-Dataset-Scheduling-in-Apache-Airflow.pdf" aria-label="Slides for Mastering Advanced Dataset Scheduling">Slides&nbsp;<span aria-hidden="true">&rsaquo;</span></a>
+        </p>
+      </article>
+    </div>
+    <p class="more"><a href="{{ '/talks/' | relative_url }}">See all talks&nbsp;<span aria-hidden="true">&rsaquo;</span></a></p>
+  </section>
+
+  <section class="wrap section" id="experience">
+    <h2>Experience.</h2>
+    <div class="row row-job">
+      <h3>Apple</h3>
+      <p>Software Engineer</p>
+      <p class="when">2026 – now</p>
+    </div>
+    <div class="row row-job">
+      <h3>Astronomer</h3>
+      <p>Senior Software Engineer</p>
+      <p class="when">2022 – 2026</p>
+    </div>
+    <div class="row row-job">
+      <h3>Wadhwani AI</h3>
+      <p>Senior Software Engineer</p>
+      <p class="when">2019 – 2021</p>
+    </div>
+    <div class="row row-job">
+      <h3>DreamVu</h3>
+      <p>Software Development Engineer</p>
+      <p class="when">2017 – 2019</p>
+    </div>
+    <div class="row row-job">
+      <h3>AapkaPainter</h3>
+      <p>Software Engineer</p>
+      <p class="when">2016 – 2017</p>
+    </div>
+    <p class="more-left"><a href="{{ '/background/' | relative_url }}">See full background&nbsp;<span aria-hidden="true">&rsaquo;</span></a></p>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Get in touch.</h2>
+    <p>
+      <a class="button" href="mailto:{{ site.author.email }}">Email me</a>
+      <a href="{{ '/resume/' | relative_url }}">View resume&nbsp;<span aria-hidden="true">&rsaquo;</span></a>
+    </p>
+  </section>
+</main>
