@@ -1,7 +1,7 @@
 {
   "name": "ankit-chaurasia-website",
   "version": "0.0.1",
-  "description": "Personal website for Ankit Chaurasia - Senior Software Engineer at Astronomer",
+  "description": "Personal website for Ankit Chaurasia - Software Engineer at Apple",
   "main": "index.js",
   "scripts": {
     "spell-check": "cspell \"**/*.{md,html,css,js,yml,yaml}\" --config cspell.json",

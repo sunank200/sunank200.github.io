@@ -16,12 +16,17 @@ You can also browse my [Google Scholar](https://scholar.google.com/citations?use
 
 [📄 PDF](https://dl.acm.org/doi/10.1145/3394486.3403363){: .btn .btn-primary} [🎥 Video](https://youtu.be/LP_A4jydmz4){: .btn .btn-outline}
 
+## Writing
+
+- [Airflow Survey 2025](https://airflow.apache.org/blog/airflow-survey-2025/) - Apache Airflow blog, January 2026
+- [Airflow Survey 2024](https://airflow.apache.org/blog/airflow-survey-2024/) - Apache Airflow blog, February 2025
+
 ## Academic Work
 
 ### A Real-time Travel Planning algorithm via multimodal transport network for advanced traveler information system (ATIS)
 
 **Authors:** **Ankit Chaurasia**, Karnika Agarwal, Kshitij Kadane  
-**Venue:** 2019 International Conference on Machine Learning (ICML) Workshop on Computational Biology  
+**Type:** B.Tech thesis, National Institute of Technology Warangal, 2016  
 **Description:** Developed an award-winning algorithm for real-time bus position reporting without GPS
 
 [📄 Thesis](https://tinyurl.com/v659tvp4){: .btn .btn-primary}

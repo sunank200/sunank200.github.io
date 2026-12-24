@@ -4,7 +4,7 @@
 [![GitHub Pages](https://img.shields.io/badge/Deployed%20on-GitHub%20Pages-green)](https://sunank200.github.io)
 [![Jekyll](https://img.shields.io/badge/Built%20with-Jekyll-red)](https://jekyllrb.com)
 
-> **Senior Software Engineer & Open Source Contributor**  
+> **Software Engineer at Apple & Open Source Contributor**  
 > Building scalable data infrastructure and contributing to impactful open source projects
 
 ## 🌐 Live Website
@@ -14,7 +14,7 @@
 
 ## 📋 About This Website
 
-This is my personal portfolio website showcasing my professional journey as a Senior Software Engineer at Astronomer, where I work on Apache Airflow and contribute to open source projects. The website features a modern, responsive design with comprehensive information about my experience, education, projects, and achievements.
+This is my personal portfolio website showcasing my professional journey as a Software Engineer at Apple and an Apache Airflow open source contributor. The website features a modern, responsive design with comprehensive information about my experience, education, projects, and achievements.
 
 ### 🎯 Key Features
 
@@ -50,15 +50,13 @@ This is my personal portfolio website showcasing my professional journey as a Se
 
 ## 🚀 Professional Highlights
 
-### Current Role - Astronomer
+### Current Role - Apple
 
-- **Senior Software Engineer** working on Apache Airflow 3.0
-- **Ask-Astro** - LLM application for Apache Airflow community
-- **Universal Transfer Operator** - Simplifying data workflows
-- **Open Source Contributions** - Active in Apache Airflow ecosystem
+- **Software Engineer** (June 2026 - Present)
 
 ### Previous Experience
 
+- **Astronomer** - Senior Software Engineer working on Apache Airflow 3.0, Ask-Astro and Universal Transfer Operator
 - **Wadhwani AI** - $2M Google AI Impact Challenge winner
 - **DreamVu Inc.** - VR/AR video processing software
 - **aapkapainter.com** - Founding team member, payment gateway integration

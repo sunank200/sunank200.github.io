@@ -55,6 +55,32 @@ subtitle: Technical talks and conference presentations
 
 ## Talks & Presentations
 
+### 2026
+
+#### Streamlining Your Airflow Upgrade (Bangalore Meetup)
+
+**Event:** [Bangalore Apache Airflow Meetup](https://www.meetup.com/bangalore-apache-airflow-meetup/events/316187434/) - Uber Bangalore Office  
+**Date:** October 7, 2026
+
+<div class="talk-links">
+<a href="https://www.meetup.com/bangalore-apache-airflow-meetup/events/316187434/" class="btn btn-primary" target="_blank">🔗 View Meetup Event</a>
+</div>
+
+---
+
+#### Streamlining Your Airflow Upgrade: Essential Tools for Migrating from 2.x to 3
+
+**Event:** [Apache Airflow Summit 2026](https://airflowsummit.org/) - Austin  
+**Date:** August 31, 2026
+
+<div class="talk-links">
+<a href="https://airflowsummit.org/sessions/2026/streamlining-your-airflow-upgrade-essential-tools-for-migrating-from-2-x-to-3/" class="btn btn-primary" target="_blank">🔗 View Talk on Airflow Summit</a>
+<a href="https://www.youtube.com/watch?v=lXoXT5tatUw" class="btn btn-outline" target="_blank">🎥 Watch on YouTube</a>
+<a href="https://airflowsummit.org/slides/2026/streamlining-your-airflow-upgrade.pdf" class="btn btn-outline" target="_blank">📊 View Slides</a>
+</div>
+
+---
+
 ### 2025
 
 #### Beyond Execution Dates: Empowering inference execution and hyper-parameter tuning with Airflow 3
@@ -65,6 +91,8 @@ subtitle: Technical talks and conference presentations
 
 <div class="talk-links">
 <a href="https://airflowsummit.org/sessions/2025/beyond-execution-dates-empowering-inference-execution-and-hyper-parameter-tuning-with-airflow-3/" class="btn btn-primary" target="_blank">🔗 View Talk on Airflow Summit</a>
+<a href="https://www.youtube.com/watch?v=a_OUOllCBmA" class="btn btn-outline" target="_blank">🎥 Watch on YouTube</a>
+<a href="https://airflowsummit.org/slides/2025/beyond-execution-dates.pdf" class="btn btn-outline" target="_blank">📊 View Slides</a>
 </div>
 
 ---
@@ -76,6 +104,19 @@ subtitle: Technical talks and conference presentations
 
 <div class="talk-links">
 <a href="https://airflowsummit.org/sessions/2025/seamless-airflow-upgrades/" class="btn btn-primary" target="_blank">🔗 View Talk on Airflow Summit</a>
+<a href="https://www.youtube.com/watch?v=u-Ce_VWumoA" class="btn btn-outline" target="_blank">🎥 Watch on YouTube</a>
+<a href="https://airflowsummit.org/slides/2025/seamless-airflow-upgrades-migrating-from-2_x-to-3.pdf" class="btn btn-outline" target="_blank">📊 View Slides</a>
+</div>
+
+---
+
+#### Airflow Monthly Town Hall
+
+**Event:** Apache Airflow Monthly Virtual Town Hall - Online  
+**Date:** July 2025
+
+<div class="talk-links">
+<a href="https://youtu.be/3wvR-gHNWrI" class="btn btn-outline" target="_blank">🎥 Watch on YouTube</a>
 </div>
 
 ---
@@ -89,6 +130,8 @@ subtitle: Technical talks and conference presentations
 
 <div class="talk-links">
 <a href="https://airflowsummit.org/sessions/2024/mastering-advanced-dataset-scheduling-in-apache-airflow/" class="btn btn-primary" target="_blank">🔗 View Talk on Airflow Summit</a>
+<a href="https://www.youtube.com/watch?v=qkMSarl7BVE" class="btn btn-outline" target="_blank">🎥 Watch on YouTube</a>
+<a href="https://airflowsummit.org/slides/2024/69-Mastering-Advanced-Dataset-Scheduling-in-Apache-Airflow.pdf" class="btn btn-outline" target="_blank">📊 View Slides</a>
 </div>
 
 ---
