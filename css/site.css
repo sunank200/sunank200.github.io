@@ -188,7 +188,7 @@ iframe {
   padding-bottom: clamp(72px, 9vw, 112px);
 }
 
-#experience {
+.band + .section {
   padding-top: clamp(72px, 9vw, 112px);
 }
 
