@@ -62,6 +62,8 @@ subtitle: Technical talks and conference presentations
 **Event:** [Bangalore Apache Airflow Meetup](https://www.meetup.com/bangalore-apache-airflow-meetup/events/316187434/) - Uber Bangalore Office  
 **Date:** October 7, 2026
 
+Meetup version of my Airflow Summit 2026 talk.
+
 <div class="talk-links">
 <a href="https://www.meetup.com/bangalore-apache-airflow-meetup/events/316187434/" class="btn btn-primary" target="_blank">🔗 View Meetup Event</a>
 </div>
@@ -72,6 +74,8 @@ subtitle: Technical talks and conference presentations
 
 **Event:** [Apache Airflow Summit 2026](https://airflowsummit.org/) - Austin  
 **Date:** August 31, 2026
+
+Updated version of my 2025 talk, for teams still moving from Airflow 2.x to 3.
 
 <div class="talk-links">
 <a href="https://airflowsummit.org/sessions/2026/streamlining-your-airflow-upgrade-essential-tools-for-migrating-from-2-x-to-3/" class="btn btn-primary" target="_blank">🔗 View Talk on Airflow Summit</a>
@@ -101,6 +105,8 @@ subtitle: Technical talks and conference presentations
 
 **Event:** [Apache Airflow Summit 2025](https://airflowsummit.org/) - Seattle  
 **Date:** 2025
+
+First version of the talk, covering upgrade prerequisites, `airflow config update` and Ruff checks for Airflow 3.
 
 <div class="talk-links">
 <a href="https://airflowsummit.org/sessions/2025/seamless-airflow-upgrades/" class="btn btn-primary" target="_blank">🔗 View Talk on Airflow Summit</a>
